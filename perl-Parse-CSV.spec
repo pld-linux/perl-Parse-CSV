@@ -8,13 +8,13 @@
 Summary:	Parse::CSV - Highly flexible CVS parser for large files
 Summary(pl.UTF-8):	Parse::CSV - bardzo elastyczny analizator CSV dla dużych plików
 Name:		perl-Parse-CSV
-Version:	1.00
+Version:	2.07
 Release:	1
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/Parse/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	16089fae987c5d52c0a13acdfc478632
+# Source0-md5:	9a059792dcf824495de60f59cbc1a86f
 URL:		http://search.cpan.org/dist/Parse-CSV/
 BuildRequires:	perl-devel >= 1:5.8.0
 BuildRequires:	rpm-perlprov >= 4.1-13
